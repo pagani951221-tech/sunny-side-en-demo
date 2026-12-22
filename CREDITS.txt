@@ -13,6 +13,11 @@ table-top.jpg    / @davey_gravy       / https://unsplash.com/photos/krsKfCC1lYw
 pink-table.jpg   / @colincyruz        / https://unsplash.com/photos/7N8amvEYF-0
 window-table.jpg / @jojoyuen          / https://unsplash.com/photos/ikyvQMc4ePA
 
-granola.jpg, spread.jpg and pink-table.jpg are not used on the page.
+Cut out of the photos above for "Make your own plate" (img/plate/):
+toast, scrambled, tomatoes, avocado, part of greens and the plate itself from pink-table.jpg;
+fried from hero.jpg; poached, bacon, potato, fruit and part of greens from table-top.jpg;
+pancakes from spread.jpg; granola from granola.jpg.
+The plate is rebuilt from the clean part of its rim, because glasses cover the rest in the photo.
+The fried potatoes are cut from table-top.jpg.
 
 Fonts: Besley, Libre Franklin (SIL Open Font License, via Google Fonts)

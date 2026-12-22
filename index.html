@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sunny Side Kitchen, breakfast and brunch menu (fictional demo)</title>
 <meta name="description" content="Demo website for a fictional café: the full breakfast and brunch menu with sample prices, a make-your-own plate with kitchen times, and opening hours. Not a real business.">
 <meta name="robots" content="noindex">
@@ -10,7 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Besley:wght@700&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#eggs">Skip to the menu</a>
@@ -22,12 +23,13 @@
   </header>
 
   <main>
-    <h1>Breakfast and brunch until 3pm</h1>
+    <h1><span>Breakfast</span> <span>and brunch</span> <span>until 3pm</span></h1>
 
     <div class="menu">
       <img class="egg" src="img/hero.jpg" alt="A fried egg with chilli flakes on avocado toast, on a white square plate" width="1400" height="1400" fetchpriority="high">
+      <nav class="index" aria-label="Menu sections"><a href="#eggs">Eggs</a><a href="#griddle">Griddle</a><a href="#bowls">Bowls</a><a href="#toast">On toast</a><a href="#sides">Sides</a><a href="#drinks">Drinks</a></nav>
       <section class="a" id="eggs">
-        <h2>Eggs</h2>
+        <div class="top"><h2>Eggs</h2><a class="next" href="#griddle">Griddle<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
         <ul>
           <li><b>Avocado toast with a fried egg</b><span class="p">12.50</span><span class="d">Sourdough, smashed avocado, chilli flakes</span></li>
           <li><b>Two eggs, how you like them</b><span class="p">9</span><span class="d">Fried, poached or scrambled, two slices of toast</span></li>
@@ -38,8 +40,9 @@
           <li><b>Cheese omelette</b><span class="p">12</span><span class="d">Three eggs, cheddar, a green salad</span></li>
         </ul>
       </section>
-      <section class="b">
-        <h2>Griddle</h2>
+      <section class="b" id="griddle">
+        <div class="top"><h2>Griddle</h2><a class="next" href="#bowls">Bowls<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
+        <figure class="food"><img src="img/frenchtoast.jpg" alt="Stacked French toast with banana slices, blueberries and icing sugar on a black plate" width="1100" height="1422" loading="lazy"></figure>
         <ul>
           <li><b>Blueberry French toast</b><span class="p">14</span><span class="d">Three slices of brioche, banana, maple syrup</span></li>
           <li><b>Pomegranate pancakes</b><span class="p">13</span><span class="d">Two thick ones with cream and chocolate</span></li>
@@ -50,30 +53,32 @@
           <li><b>Children’s pancake</b><span class="p">6</span><span class="d">One small pancake, fruit, syrup</span></li>
         </ul>
       </section>
-      <section>
-        <h2>Bowls</h2>
+      <section id="bowls">
+        <div class="top"><h2>Bowls</h2><a class="next" href="#toast">On toast<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
         <ul>
           <li><b>Yogurt and berries</b><span class="p">10</span><span class="d">Kiwi, strawberries, seeds, honey</span></li>
           <li><b>Porridge</b><span class="p">9.50</span><span class="d">Oat milk or cow’s milk, orange, blueberries</span></li>
           <li><b>Granola</b><span class="p">8.50</span><span class="d">We bake it with oats, almonds and coconut</span></li>
           <li><b>Fruit plate</b><span class="p">8</span><span class="d">Whatever came in this morning</span></li>
         </ul>
+        <figure class="food"><img src="img/granola.jpg" alt="Bowls of yogurt with berries and of porridge with orange, seen from above" width="1100" height="734" loading="lazy"><figcaption>Yogurt and berries, $10, and porridge, $9.50</figcaption></figure>
       </section>
-      <section>
-        <h2>On toast</h2>
+      <section id="toast">
+        <div class="top"><h2>On toast</h2><a class="next" href="#sides">Sides<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
         <ul>
           <li><b>Tomato and avocado</b><span class="p">11</span><span class="d">Two slices, olive oil, black pepper</span></li>
           <li><b>Smashed peas on rye</b><span class="p">10.50</span><span class="d">Mint, lemon, pomegranate</span></li>
           <li><b>Peanut butter and banana</b><span class="p">6.50</span><span class="d">A pinch of salt on top</span></li>
           <li><b>Butter and jam</b><span class="p">5</span><span class="d">Three slices, jam in a jar</span></li>
         </ul>
+        <figure class="food"><img src="img/pink-table.jpg" alt="Scrambled eggs with rye bread and cherry tomatoes, and smashed peas on rye, on a pink table seen from above" width="1100" height="1650" loading="lazy"><figcaption>Smashed peas on rye, $10.50, and scrambled eggs on rye, $12.50</figcaption></figure>
       </section>
-      <section>
-        <h2>Sides</h2>
+      <section id="sides">
+        <div class="top"><h2>Sides</h2><a class="next" href="#drinks">Drinks<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
         <ul class="short">
           <li><b>Bacon</b><span class="p">4</span></li>
-          <li><b>Smashed avocado</b><span class="p">3.50</span></li>
-          <li><b>Hash brown</b><span class="p">3.50</span></li>
+          <li><b>Sliced avocado</b><span class="p">3.50</span></li>
+          <li><b>Fried potatoes</b><span class="p">3.50</span></li>
           <li><b>Roast tomatoes</b><span class="p">3</span></li>
           <li><b>Garlic greens</b><span class="p">3</span></li>
           <li><b>Fresh fruit</b><span class="p">3</span></li>
@@ -81,8 +86,8 @@
           <li><b>Gluten-free bread</b><span class="p">1.50</span></li>
         </ul>
       </section>
-      <section>
-        <h2>Drinks</h2>
+      <section id="drinks">
+        <div class="top"><h2>Drinks</h2><a class="next" href="#plate">Make a plate<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
         <ul class="short">
           <li><b>Filter coffee, one refill</b><span class="p">3.50</span></li>
           <li><b>Flat white</b><span class="p">4.50</span></li>
@@ -101,27 +106,33 @@
         <h2>Make your own plate</h2>
         <p>Tick one base, your eggs and up to two sides.</p>
       </div>
+      <div class="build">
+      <div class="dish">
+        <div class="round" id="round" aria-hidden="true"><img src="img/plate/plate.webp" alt="" width="880" height="880" loading="lazy"></div>
+        <p class="sum" id="sum" aria-live="polite"></p>
+      </div>
       <fieldset><legend>Base</legend>
-            <label><input type="radio" name="base" value="Sourdough toast" data-price="7" data-min="4" checked><span>Sourdough toast</span><span class="p">7</span></label>
-            <label><input type="radio" name="base" value="Pancakes" data-price="9" data-min="9"><span>Pancakes</span><span class="p">9</span></label>
-            <label><input type="radio" name="base" value="Granola bowl" data-price="8" data-min="2"><span>Granola bowl</span><span class="p">8</span></label>
+            <label><input type="radio" name="base" value="Sourdough toast" data-price="7" data-min="4" checked><img src="img/plate/toast.webp" alt="" width="440" height="440" loading="lazy"><span>Sourdough toast</span><span class="p">7</span></label>
+            <label><input type="radio" name="base" value="Pancakes" data-price="9" data-min="9"><img src="img/plate/pancakes.webp" alt="" width="430" height="426" loading="lazy"><span>Pancakes</span><span class="p">9</span></label>
+            <label><input type="radio" name="base" value="Granola bowl" data-price="8" data-min="2"><img src="img/plate/granola.webp" alt="" width="450" height="437" loading="lazy"><span>Granola bowl</span><span class="p">8</span></label>
       </fieldset>
       <fieldset><legend>Eggs</legend>
-            <label><input type="radio" name="eggs" value="Fried eggs" data-price="3" data-min="4" checked><span>Fried eggs</span><span class="p">3</span></label>
-            <label><input type="radio" name="eggs" value="Poached eggs" data-price="3.5" data-min="6"><span>Poached eggs</span><span class="p">3.50</span></label>
-            <label><input type="radio" name="eggs" value="Scrambled eggs" data-price="3.5" data-min="5"><span>Scrambled eggs</span><span class="p">3.50</span></label>
-            <label><input type="radio" name="eggs" value="No eggs" data-price="0" data-min="0"><span>No eggs</span><span class="p"></span></label>
+            <label><input type="radio" name="eggs" value="Fried eggs" data-price="3" data-min="4" checked><img src="img/plate/fried.webp" alt="" width="470" height="460" loading="lazy"><span>Fried eggs</span><span class="p">3</span></label>
+            <label><input type="radio" name="eggs" value="Poached eggs" data-price="3.5" data-min="6"><img src="img/plate/poached.webp" alt="" width="290" height="402" loading="lazy"><span>Poached eggs</span><span class="p">3.50</span></label>
+            <label><input type="radio" name="eggs" value="Scrambled eggs" data-price="3.5" data-min="5"><img src="img/plate/scrambled.webp" alt="" width="430" height="345" loading="lazy"><span>Scrambled eggs</span><span class="p">3.50</span></label>
+            <label class="none"><input type="radio" name="eggs" value="No eggs" data-price="0" data-min="0"><span>No eggs</span><span class="p"></span></label>
       </fieldset>
       <fieldset class="two"><legend>Sides, up to two</legend>
-            <label><input type="checkbox" name="side" value="Bacon" data-price="4" data-min="8"><span>Bacon</span><span class="p">4</span></label>
-            <label><input type="checkbox" name="side" value="Smashed avocado" data-price="3.5" data-min="2" checked><span>Smashed avocado</span><span class="p">3.50</span></label>
-            <label><input type="checkbox" name="side" value="Roast tomatoes" data-price="3" data-min="7"><span>Roast tomatoes</span><span class="p">3</span></label>
-            <label><input type="checkbox" name="side" value="Hash brown" data-price="3.5" data-min="10"><span>Hash brown</span><span class="p">3.50</span></label>
-            <label><input type="checkbox" name="side" value="Garlic greens" data-price="3" data-min="5"><span>Garlic greens</span><span class="p">3</span></label>
-            <label><input type="checkbox" name="side" value="Fresh fruit" data-price="3" data-min="1"><span>Fresh fruit</span><span class="p">3</span></label>
+            <p class="note" id="note" role="status">Tick a third and the first comes off.</p>
+            <label><input type="checkbox" name="side" value="Bacon" data-price="4" data-min="8"><img src="img/plate/bacon.webp" alt="" width="280" height="403" loading="lazy"><span>Bacon</span><span class="p">4</span></label>
+            <label><input type="checkbox" name="side" value="Sliced avocado" data-price="3.5" data-min="2" checked><img src="img/plate/avocado.webp" alt="" width="370" height="340" loading="lazy"><span>Sliced avocado</span><span class="p">3.50</span></label>
+            <label><input type="checkbox" name="side" value="Roast tomatoes" data-price="3" data-min="7"><img src="img/plate/tomatoes.webp" alt="" width="360" height="320" loading="lazy"><span>Roast tomatoes</span><span class="p">3</span></label>
+            <label><input type="checkbox" name="side" value="Fried potatoes" data-price="3.5" data-min="10"><img src="img/plate/potato.webp" alt="" width="400" height="370" loading="lazy"><span>Fried potatoes</span><span class="p">3.50</span></label>
+            <label><input type="checkbox" name="side" value="Garlic greens" data-price="3" data-min="5"><img src="img/plate/greens.webp" alt="" width="360" height="320" loading="lazy"><span>Garlic greens</span><span class="p">3</span></label>
+            <label><input type="checkbox" name="side" value="Fresh fruit" data-price="3" data-min="1"><img src="img/plate/fruit.webp" alt="" width="270" height="272" loading="lazy"><span>Fresh fruit</span><span class="p">3</span></label>
       </fieldset>
+      </div>
       <div class="total">
-        <p class="sum" id="sum" aria-live="polite"></p>
         <div class="bars" id="bars"></div>
         <p id="why"></p>
       </div>
@@ -148,7 +159,7 @@
     <p>28 Sample Street, Brightside (made-up address). The kitchen takes its last order fifteen minutes before we close.</p>
   </section>
   <section id="weekends">
-    <h2>Weekends and groups</h2>
+    <h2>Weekends and&nbsp;groups</h2>
     <p>We don’t take bookings on Saturday or Sunday. Give your name at the door and we will text you when a table is free. It is usually quiet before nine and again after half past one.</p>
     <p>On weekdays you can book for six or more. Call the day before, so we know how much bread to order.</p>
     <p>There are two high chairs, and room by the door for one pushchair. Dogs are fine at the outside tables.</p>
@@ -159,6 +170,6 @@
 <footer>
   <p><strong>Sunny Side Kitchen is a concept demo, not a real business.</strong> The name, address, hours, dishes and prices are sample content. Photos are from <a href="https://unsplash.com">Unsplash</a>, credited in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
 </footer>
-<script src="plate.js?v=2"></script>
+<script src="plate.js?v=3"></script>
 </body>
 </html>
