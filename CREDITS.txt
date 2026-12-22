@@ -1,4 +1,4 @@
-Sunny Side Kitchen — concept demo (fictional business)
+Sunny Side Kitchen, concept demo (fictional business)
 
 Photos: Unsplash License (free for commercial use, no attribution required; credited anyway)
 https://unsplash.com/license
@@ -13,5 +13,6 @@ table-top.jpg    / @davey_gravy       / https://unsplash.com/photos/krsKfCC1lYw
 pink-table.jpg   / @colincyruz        / https://unsplash.com/photos/7N8amvEYF-0
 window-table.jpg / @jojoyuen          / https://unsplash.com/photos/ikyvQMc4ePA
 
-Fonts: Bricolage Grotesque, Figtree, Shrikhand (SIL Open Font License, via Google Fonts)
-Scripts: Lenis 1.3.32 (MIT)
+granola.jpg, spread.jpg and pink-table.jpg are not used on the page.
+
+Fonts: Besley, Libre Franklin (SIL Open Font License, via Google Fonts)
