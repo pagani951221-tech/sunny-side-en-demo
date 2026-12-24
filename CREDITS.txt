@@ -1,5 +1,13 @@
 Sunny Side Kitchen, concept demo (fictional business)
 
+3D: the pan, the eggs and all the food are built by code made for this page (src/), drawn with three.js (MIT License, https://threejs.org).
+Every picture on the page is taken from that same 3D scene. No AI-generated images.
+Light in the reflections (m/light.webp): from a studio picture by Poly Haven, CC0, https://polyhaven.com
+Fonts: Besley, Libre Franklin (SIL Open Font License, via Google Fonts)
+
+
+The photos below belong to the first version of this page. They are still in img/ but the page no longer shows them.
+
 Photos: Unsplash License (free for commercial use, no attribution required; credited anyway)
 https://unsplash.com/license
 Downloaded 2026-12-21. All are free (non-Unsplash+) photos. No AI-generated images.
@@ -19,5 +27,3 @@ fried from hero.jpg; poached, bacon, potato, fruit and part of greens from table
 pancakes from spread.jpg; granola from granola.jpg.
 The plate is rebuilt from the clean part of its rim, because glasses cover the rest in the photo.
 The fried potatoes are cut from table-top.jpg.
-
-Fonts: Besley, Libre Franklin (SIL Open Font License, via Google Fonts)

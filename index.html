@@ -6,149 +6,133 @@
 <title>Sunny Side Kitchen, breakfast and brunch menu (fictional demo)</title>
 <meta name="description" content="Demo website for a fictional café: the full breakfast and brunch menu with sample prices, a make-your-own plate with kitchen times, and opening hours. Not a real business.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F6E7AE">
+<meta name="theme-color" content="#F4D77A">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('live')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Besley:wght@700&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet">
+<script>setTimeout(()=>{const f=document.getElementById('gf');if(f&&!f.sheet){const n=f.cloneNode();n.media='print';n.onload=()=>n.media='all';f.replaceWith(n)}},1200)</script><link id="gf" href="https://fonts.googleapis.com/css2?family=Besley:wght@700&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4r6">
 </head>
 <body>
-<a class="skip" href="#eggs">Skip to the menu</a>
-<div class="sheet">
-  <header>
-    <nav aria-label="Main"><a href="#plate">Make a plate</a><a href="#weekends">Weekends</a><a href="#hours">Hours</a></nav>
-    <p class="brand">Sunny Side Kitchen</p>
-    <p class="demo">Fictional demo</p>
-  </header>
+<a class="skip" href="#menu">Skip to the menu</a>
+<header>
+  <p class="brand">Sunny Side Kitchen <span>Fictional demo</span></p>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#hours">Hours</a><a class="btn" href="#plate">Make a plate</a></nav>
+</header>
 
-  <main>
-    <h1><span>Breakfast</span> <span>and brunch</span> <span>until 3pm</span></h1>
+<main>
+<section id="show">
+  <div class="pin">
+    <picture class="poster"><source media="(max-aspect-ratio:649/1000) and (max-height:719px)" srcset="img/pan-short.webp"><source media="(max-aspect-ratio:95/100)" srcset="img/pan-m.webp"><img src="img/pan-d.webp" alt="" fetchpriority="high"></picture>
+    <canvas id="pan" role="img" aria-label="An iron frying pan with eggs in it. Tap the pan to crack another egg, or push a yolk and it wobbles."></canvas>
 
-    <div class="menu">
-      <img class="egg" src="img/hero.jpg" alt="A fried egg with chilli flakes on avocado toast, on a white square plate" width="1400" height="1400" fetchpriority="high">
-      <nav class="index" aria-label="Menu sections"><a href="#eggs">Eggs</a><a href="#griddle">Griddle</a><a href="#bowls">Bowls</a><a href="#toast">On toast</a><a href="#sides">Sides</a><a href="#drinks">Drinks</a></nav>
-      <section class="a" id="eggs">
-        <div class="top"><h2>Eggs</h2><a class="next" href="#griddle">Griddle<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
-        <ul>
-          <li><b>Avocado toast with a fried egg</b><span class="p">12.50</span><span class="d">Sourdough, smashed avocado, chilli flakes</span></li>
-          <li><b>Two eggs, how you like them</b><span class="p">9</span><span class="d">Fried, poached or scrambled, two slices of toast</span></li>
-          <li><b>Bacon and eggs</b><span class="p">14</span><span class="d">Two eggs, four rashers, toast</span></li>
-          <li><b>Poached eggs and potatoes</b><span class="p">14</span><span class="d">Two eggs, fried potatoes, spinach</span></li>
-          <li><b>Poached eggs and roast tomatoes</b><span class="p">14</span><span class="d">With garlic greens and seeds</span></li>
-          <li><b>Scrambled eggs on rye</b><span class="p">12.50</span><span class="d">Chives, cherry tomatoes, buttered rye</span></li>
-          <li><b>Cheese omelette</b><span class="p">12</span><span class="d">Three eggs, cheddar, a green salad</span></li>
-        </ul>
-      </section>
-      <section class="b" id="griddle">
-        <div class="top"><h2>Griddle</h2><a class="next" href="#bowls">Bowls<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
-        <figure class="food"><img src="img/frenchtoast.jpg" alt="Stacked French toast with banana slices, blueberries and icing sugar on a black plate" width="1100" height="1422" loading="lazy"></figure>
-        <ul>
-          <li><b>Blueberry French toast</b><span class="p">14</span><span class="d">Three slices of brioche, banana, maple syrup</span></li>
-          <li><b>Pomegranate pancakes</b><span class="p">13</span><span class="d">Two thick ones with cream and chocolate</span></li>
-          <li><b>Pancakes and ice cream</b><span class="p">14</span><span class="d">Stack of three, vanilla ice cream, berries</span></li>
-          <li><b>Strawberry waffle</b><span class="p">12</span><span class="d">Strawberries, blueberries, yogurt</span></li>
-          <li><b>Caramel waffle</b><span class="p">11.50</span><span class="d">Whipped cream and caramel sauce</span></li>
-          <li><b>Plain waffles</b><span class="p">11</span><span class="d">Four quarters, with berry, chocolate and cream to dip</span></li>
-          <li><b>Children’s pancake</b><span class="p">6</span><span class="d">One small pancake, fruit, syrup</span></li>
-        </ul>
-      </section>
-      <section id="bowls">
-        <div class="top"><h2>Bowls</h2><a class="next" href="#toast">On toast<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
-        <ul>
-          <li><b>Yogurt and berries</b><span class="p">10</span><span class="d">Kiwi, strawberries, seeds, honey</span></li>
-          <li><b>Porridge</b><span class="p">9.50</span><span class="d">Oat milk or cow’s milk, orange, blueberries</span></li>
-          <li><b>Granola</b><span class="p">8.50</span><span class="d">We bake it with oats, almonds and coconut</span></li>
-          <li><b>Fruit plate</b><span class="p">8</span><span class="d">Whatever came in this morning</span></li>
-        </ul>
-        <figure class="food"><img src="img/granola.jpg" alt="Bowls of yogurt with berries and of porridge with orange, seen from above" width="1100" height="734" loading="lazy"><figcaption>Yogurt and berries, $10, and porridge, $9.50</figcaption></figure>
-      </section>
-      <section id="toast">
-        <div class="top"><h2>On toast</h2><a class="next" href="#sides">Sides<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
-        <ul>
-          <li><b>Tomato and avocado</b><span class="p">11</span><span class="d">Two slices, olive oil, black pepper</span></li>
-          <li><b>Smashed peas on rye</b><span class="p">10.50</span><span class="d">Mint, lemon, pomegranate</span></li>
-          <li><b>Peanut butter and banana</b><span class="p">6.50</span><span class="d">A pinch of salt on top</span></li>
-          <li><b>Butter and jam</b><span class="p">5</span><span class="d">Three slices, jam in a jar</span></li>
-        </ul>
-        <figure class="food"><img src="img/pink-table.jpg" alt="Scrambled eggs with rye bread and cherry tomatoes, and smashed peas on rye, on a pink table seen from above" width="1100" height="1650" loading="lazy"><figcaption>Smashed peas on rye, $10.50, and scrambled eggs on rye, $12.50</figcaption></figure>
-      </section>
-      <section id="sides">
-        <div class="top"><h2>Sides</h2><a class="next" href="#drinks">Drinks<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
-        <ul class="short">
-          <li><b>Bacon</b><span class="p">4</span></li>
-          <li><b>Sliced avocado</b><span class="p">3.50</span></li>
-          <li><b>Fried potatoes</b><span class="p">3.50</span></li>
-          <li><b>Roast tomatoes</b><span class="p">3</span></li>
-          <li><b>Garlic greens</b><span class="p">3</span></li>
-          <li><b>Fresh fruit</b><span class="p">3</span></li>
-          <li><b>One more egg</b><span class="p">2</span></li>
-          <li><b>Gluten-free bread</b><span class="p">1.50</span></li>
-        </ul>
-      </section>
-      <section id="drinks">
-        <div class="top"><h2>Drinks</h2><a class="next" href="#plate">Make a plate<svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M6 1v11M1.5 8L6 12.5 10.5 8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
-        <ul class="short">
-          <li><b>Filter coffee, one refill</b><span class="p">3.50</span></li>
-          <li><b>Flat white</b><span class="p">4.50</span></li>
-          <li><b>Latte</b><span class="p">4.75</span></li>
-          <li><b>Hot chocolate</b><span class="p">4.75</span></li>
-          <li><b>Pot of tea</b><span class="p">4</span></li>
-          <li><b>Orange juice, pressed here</b><span class="p">5</span></li>
-          <li><b>Apple juice</b><span class="p">3.50</span></li>
-          <li><b>Sparkling water</b><span class="p">3</span></li>
-        </ul>
-      </section>
+    <div class="hero on" data-stop>
+      <h1>Breakfast and <br>brunch until 3pm</h1>
+      <p>Open from eight every day except Tuesday, and until half past three at weekends.</p>
+      <button class="btn" id="crack" type="button">Crack an egg</button>
     </div>
+    <div class="st" data-stop id="s-butter"><h2>Butter</h2><p>It goes in first and melts until it foams.</p></div>
+    <div class="st" data-stop id="s-eggs"><h2>Eggs</h2><p>Fried, poached or scrambled, from $3.</p></div>
+    <div class="st" data-stop id="s-lace"><h2>Four minutes</h2><p>Soft yolk, white set, the edge brown and crisp.</p></div>
+    <div class="st" data-stop id="s-bacon"><h2>Bacon</h2><p>Eight minutes, until it curls. $4 on the side.</p></div>
+    <div class="st r" data-stop id="s-toast"><h2>Toast</h2><p>Sourdough, four minutes. $7 as the base of a plate.</p></div>
+    <div class="st" data-stop id="s-plate"><h2>On the plate</h2><p>Everything cooks at once. Putting it together takes three minutes more.</p></div>
 
-    <form class="plate" id="plate">
-      <div class="plate-head">
-        <h2>Make your own plate</h2>
-        <p>Tick one base, your eggs and up to two sides.</p>
-      </div>
-      <div class="build">
-      <div class="dish">
-        <div class="round" id="round" aria-hidden="true"><img src="img/plate/plate.webp" alt="" width="880" height="880" loading="lazy"></div>
-        <p class="sum" id="sum" aria-live="polite"></p>
-      </div>
+    <form class="tool" id="form" data-stop aria-labelledby="tool-h">
+      <h2 id="tool-h">Make your own plate</h2>
       <fieldset><legend>Base</legend>
-            <label><input type="radio" name="base" value="Sourdough toast" data-price="7" data-min="4" checked><img src="img/plate/toast.webp" alt="" width="440" height="440" loading="lazy"><span>Sourdough toast</span><span class="p">7</span></label>
-            <label><input type="radio" name="base" value="Pancakes" data-price="9" data-min="9"><img src="img/plate/pancakes.webp" alt="" width="430" height="426" loading="lazy"><span>Pancakes</span><span class="p">9</span></label>
-            <label><input type="radio" name="base" value="Granola bowl" data-price="8" data-min="2"><img src="img/plate/granola.webp" alt="" width="450" height="437" loading="lazy"><span>Granola bowl</span><span class="p">8</span></label>
+        <label><input type="radio" name="base" value="Toast" data-f="toast" data-price="7" data-min="4" checked><span>Toast <i>7</i></span></label>
+        <label><input type="radio" name="base" value="Pancakes" data-f="pancakes" data-price="9" data-min="9"><span>Pancakes <i>9</i></span></label>
+        <label><input type="radio" name="base" value="Granola" data-f="bowl" data-price="8" data-min="2"><span>Granola <i>8</i></span></label>
       </fieldset>
       <fieldset><legend>Eggs</legend>
-            <label><input type="radio" name="eggs" value="Fried eggs" data-price="3" data-min="4" checked><img src="img/plate/fried.webp" alt="" width="470" height="460" loading="lazy"><span>Fried eggs</span><span class="p">3</span></label>
-            <label><input type="radio" name="eggs" value="Poached eggs" data-price="3.5" data-min="6"><img src="img/plate/poached.webp" alt="" width="290" height="402" loading="lazy"><span>Poached eggs</span><span class="p">3.50</span></label>
-            <label><input type="radio" name="eggs" value="Scrambled eggs" data-price="3.5" data-min="5"><img src="img/plate/scrambled.webp" alt="" width="430" height="345" loading="lazy"><span>Scrambled eggs</span><span class="p">3.50</span></label>
-            <label class="none"><input type="radio" name="eggs" value="No eggs" data-price="0" data-min="0"><span>No eggs</span><span class="p"></span></label>
+        <label><input type="radio" name="eggs" value="Fried eggs" data-f="fried" data-price="3" data-min="4" checked><span>Fried <i>3</i></span></label>
+        <label><input type="radio" name="eggs" value="Poached eggs" data-f="poached" data-price="3.5" data-min="6"><span>Poached <i>3.50</i></span></label>
+        <label><input type="radio" name="eggs" value="Scrambled eggs" data-f="scrambled" data-price="3.5" data-min="5"><span>Scrambled <i>3.50</i></span></label>
+        <label><input type="radio" name="eggs" value="No eggs" data-f="" data-price="0" data-min="0"><span>None</span></label>
       </fieldset>
-      <fieldset class="two"><legend>Sides, up to two</legend>
-            <p class="note" id="note" role="status">Tick a third and the first comes off.</p>
-            <label><input type="checkbox" name="side" value="Bacon" data-price="4" data-min="8"><img src="img/plate/bacon.webp" alt="" width="280" height="403" loading="lazy"><span>Bacon</span><span class="p">4</span></label>
-            <label><input type="checkbox" name="side" value="Sliced avocado" data-price="3.5" data-min="2" checked><img src="img/plate/avocado.webp" alt="" width="370" height="340" loading="lazy"><span>Sliced avocado</span><span class="p">3.50</span></label>
-            <label><input type="checkbox" name="side" value="Roast tomatoes" data-price="3" data-min="7"><img src="img/plate/tomatoes.webp" alt="" width="360" height="320" loading="lazy"><span>Roast tomatoes</span><span class="p">3</span></label>
-            <label><input type="checkbox" name="side" value="Fried potatoes" data-price="3.5" data-min="10"><img src="img/plate/potato.webp" alt="" width="400" height="370" loading="lazy"><span>Fried potatoes</span><span class="p">3.50</span></label>
-            <label><input type="checkbox" name="side" value="Garlic greens" data-price="3" data-min="5"><img src="img/plate/greens.webp" alt="" width="360" height="320" loading="lazy"><span>Garlic greens</span><span class="p">3</span></label>
-            <label><input type="checkbox" name="side" value="Fresh fruit" data-price="3" data-min="1"><img src="img/plate/fruit.webp" alt="" width="270" height="272" loading="lazy"><span>Fresh fruit</span><span class="p">3</span></label>
+      <fieldset><legend>Sides, up to two<span id="off" aria-live="polite"></span></legend>
+        <label><input type="checkbox" name="side" value="Bacon" data-f="bacon" data-price="4" data-min="8" checked><span>Bacon <i>4</i></span></label>
+        <label><input type="checkbox" name="side" value="Avocado" data-f="avocado" data-price="3.5" data-min="2" checked><span>Avocado <i>3.50</i></span></label>
+        <label><input type="checkbox" name="side" value="Tomatoes" data-f="tomatoes" data-price="3" data-min="7"><span>Tomatoes <i>3</i></span></label>
+        <label><input type="checkbox" name="side" value="Potatoes" data-f="potatoes" data-price="3.5" data-min="10"><span>Potatoes <i>3.50</i></span></label>
+        <label><input type="checkbox" name="side" value="Greens" data-f="greens" data-price="3" data-min="5"><span>Greens <i>3</i></span></label>
+        <label><input type="checkbox" name="side" value="Fruit" data-f="fruit" data-price="3" data-min="1"><span>Fruit <i>3</i></span></label>
       </fieldset>
-      </div>
-      <div class="total">
-        <div class="bars" id="bars"></div>
-        <p id="why"></p>
-      </div>
+      <p class="sum" aria-live="polite"><b id="price">$17.50</b> <span id="why">Ready in 11 minutes. The bacon takes longest.</span></p>
     </form>
-    <p class="fine">All prices are samples in dollars for this demo. Please tell us about allergies before you order. Nuts, eggs, milk and wheat are used in the same small kitchen, so we can’t promise a plate without traces.</p>
-  </main>
-</div>
+  </div>
+  <a id="plate" tabindex="-1" aria-hidden="true"></a>
+</section>
 
-<div class="strip">
-  <figure><img src="img/frenchtoast.jpg" alt="Stacked French toast with banana slices, blueberries and icing sugar on a black plate" width="1100" height="1422" loading="lazy"><figcaption>Blueberry French toast, $14</figcaption></figure>
-  <figure><img src="img/table-top.jpg" alt="Plates of poached eggs, bacon, waffles and coffee on a blue table, seen from above" width="1100" height="734" loading="lazy"><figcaption>Poached eggs, waffles, bacon and coffee</figcaption></figure>
-  <figure><img src="img/pancakes.jpg" alt="Two thick pancakes with cream, chocolate and pomegranate seeds" width="1100" height="1466" loading="lazy"><figcaption>Pomegranate pancakes, $13</figcaption></figure>
-</div>
+<section id="menu">
+  <div class="list">
+    <h2>Menu</h2>
+    <details name="menu" open><summary><h3>Eggs</h3></summary><ul>
+      <li>Avocado toast with a fried egg <b>12.50</b></li>
+      <li>Two eggs, how you like them <b>9</b></li>
+      <li>Bacon and eggs <b>14</b></li>
+      <li>Poached eggs and potatoes <b>14</b></li>
+      <li>Poached eggs and roast tomatoes <b>14</b></li>
+      <li>Scrambled eggs on rye <b>12.50</b></li>
+      <li>Cheese omelette <b>12</b></li>
+    </ul></details>
+    <details name="menu"><summary><h3>Griddle</h3></summary><ul>
+      <li>Blueberry French toast <b>14</b></li>
+      <li>Pomegranate pancakes <b>13</b></li>
+      <li>Pancakes and ice cream <b>14</b></li>
+      <li>Strawberry waffle <b>12</b></li>
+      <li>Caramel waffle <b>11.50</b></li>
+      <li>Plain waffles <b>11</b></li>
+      <li>Children’s pancake <b>6</b></li>
+    </ul></details>
+    <details name="menu"><summary><h3>Bowls</h3></summary><ul>
+      <li>Yogurt and berries <b>10</b></li>
+      <li>Porridge <b>9.50</b></li>
+      <li>Granola <b>8.50</b></li>
+      <li>Fruit plate <b>8</b></li>
+    </ul></details>
+    <details name="menu"><summary><h3>On toast</h3></summary><ul>
+      <li>Tomato and avocado <b>11</b></li>
+      <li>Smashed peas on rye <b>10.50</b></li>
+      <li>Peanut butter and banana <b>6.50</b></li>
+      <li>Butter and jam <b>5</b></li>
+    </ul></details>
+    <details name="menu"><summary><h3>Sides</h3></summary><ul>
+      <li>Bacon <b>4</b></li>
+      <li>Sliced avocado <b>3.50</b></li>
+      <li>Fried potatoes <b>3.50</b></li>
+      <li>Roast tomatoes <b>3</b></li>
+      <li>Garlic greens <b>3</b></li>
+      <li>Fresh fruit <b>3</b></li>
+      <li>One more egg <b>2</b></li>
+      <li>Gluten-free bread <b>1.50</b></li>
+    </ul></details>
+    <details name="menu"><summary><h3>Drinks</h3></summary><ul>
+      <li>Filter coffee, one refill <b>3.50</b></li>
+      <li>Flat white <b>4.50</b></li>
+      <li>Latte <b>4.75</b></li>
+      <li>Hot chocolate <b>4.75</b></li>
+      <li>Pot of tea <b>4</b></li>
+      <li>Orange juice, pressed here <b>5</b></li>
+      <li>Apple juice <b>3.50</b></li>
+      <li>Sparkling water <b>3</b></li>
+    </ul></details>
+    <p class="fine">Prices are samples in dollars. Our one small kitchen uses nuts, eggs, milk and wheat, so please tell us about allergies.</p>
+  </div>
+  <div class="pics">
+    <img src="img/egg.webp" alt="" width="1000" height="800" loading="lazy">
+    <img src="img/pancakes.webp" alt="" width="1000" height="800" loading="lazy">
+    <img src="img/bowl.webp" alt="" width="1000" height="800" loading="lazy">
+    <img src="img/toast.webp" alt="" width="1000" height="800" loading="lazy">
+    <img src="img/sides.webp" alt="" width="1000" height="800" loading="lazy">
+    <img src="img/coffee.webp" alt="" width="1000" height="800" loading="lazy">
+  </div>
+</section>
 
-<div class="info">
-  <section id="hours">
+<section id="visit">
+  <div id="hours">
     <h2>Opening hours</h2>
     <table>
       <tr><th scope="row">Monday</th><td>8:00 to 15:00</td></tr>
@@ -156,20 +140,22 @@
       <tr><th scope="row">Wednesday to Friday</th><td>8:00 to 15:00</td></tr>
       <tr><th scope="row">Saturday, Sunday</th><td>8:00 to 15:30</td></tr>
     </table>
-    <p>28 Sample Street, Brightside (made-up address). The kitchen takes its last order fifteen minutes before we close.</p>
-  </section>
-  <section id="weekends">
+    <p>28 Sample Street, Brightside (made-up address). Last order is fifteen minutes before we close.</p>
+  </div>
+  <img src="img/s-toast.webp" alt="" width="616" height="851" loading="lazy">
+  <div id="weekends">
     <h2>Weekends and&nbsp;groups</h2>
-    <p>We don’t take bookings on Saturday or Sunday. Give your name at the door and we will text you when a table is free. It is usually quiet before nine and again after half past one.</p>
-    <p>On weekdays you can book for six or more. Call the day before, so we know how much bread to order.</p>
-    <p>There are two high chairs, and room by the door for one pushchair. Dogs are fine at the outside tables.</p>
-  </section>
-  <img src="img/window-table.jpg" alt="Pancakes with ice cream, tomato toast and coffee on a round wooden table" width="1100" height="1650" loading="lazy">
-</div>
+    <p>No bookings on Saturday or Sunday. Give your name at the door and we text you when a table is free. Quietest before nine and after half past one.</p>
+    <p>Weekdays: book for six or more, the day before.</p>
+    <p>Two high chairs, room for one pushchair, dogs welcome outside.</p>
+  </div>
+</section>
+</main>
 
 <footer>
-  <p><strong>Sunny Side Kitchen is a concept demo, not a real business.</strong> The name, address, hours, dishes and prices are sample content. Photos are from <a href="https://unsplash.com">Unsplash</a>, credited in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
+  <p><strong>Sunny Side Kitchen is a concept demo, not a real business.</strong> The name, address, hours, dishes and prices are sample content. The food is drawn by code, credits in <a href="CREDITS.txt">CREDITS.txt</a>. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
 </footer>
-<script src="plate.js?v=3"></script>
+<script src="plate.js?v=4"></script>
+<script src="scene.js?v=4r7" defer></script>
 </body>
 </html>
