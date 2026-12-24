@@ -155,4 +155,4 @@ footer p{max-width:62em}
 @media (max-width:389px){nav a[href="#menu"]{display:none}}
 @media (max-width:349px){.brand{font-size:1rem}header .btn{padding:0 11px}.live .tool h2{font-size:1.5rem}label span{padding:0 9px;font-size:.94rem}.sum{font-size:.94rem}}
 /* a phone with the browser bars showing: less height */
-@media (max-aspect-ratio:649/1000) and (max-height:719px){.live .poster img{left:0;width:100%;height:100%;object-fit:cover;transform:none}}
+@media (max-aspect-ratio:649/1000) and (max-height:719px),(min-aspect-ratio:512/1000) and (max-aspect-ratio:649/1000) and (min-height:720px){.live .poster img{left:0;width:100%;height:100%;object-fit:cover;transform:none}}
