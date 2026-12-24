@@ -27,3 +27,17 @@ fried from hero.jpg; poached, bacon, potato, fruit and part of greens from table
 pancakes from spread.jpg; granola from granola.jpg.
 The plate is rebuilt from the clean part of its rim, because glasses cover the rest in the photo.
 The fried potatoes are cut from table-top.jpg.
+
+Photo version (s-photo.html), photographs in ph/: Unsplash, Unsplash License (https://unsplash.com/license), downloaded 2026-12-24
+white        /                     https://unsplash.com/photos/QKqQRIXH5oc
+frenchtoast  / @miracletwentyone / https://unsplash.com/photos/zcUgjyqEwe8
+granola      / @brookelark       / https://unsplash.com/photos/HlNcigvUi4Q
+hero         / @benkolde         / https://unsplash.com/photos/FFqNATH27EM
+table-top    / @davey_gravy      / https://unsplash.com/photos/krsKfCC1lYw
+spread       / @therachelstory   / https://unsplash.com/photos/hrlvr2ZlUNk
+pink         /                     https://unsplash.com/photos/Y-n1xwofgKg
+pancakes     / @gvdixx           / https://unsplash.com/photos/7P7jEzRmJIU
+pink-table   / @colincyruz       / https://unsplash.com/photos/7N8amvEYF-0
+plate        /                     https://unsplash.com/photos/8oNpesw9idE
+window-table / @jojoyuen         / https://unsplash.com/photos/ikyvQMc4ePA
+They are cropped; plain backgrounds are widened, and some subjects are also used as a cut-out in front of the words. pink: the pink background was changed to yellow. No AI-generated images.
