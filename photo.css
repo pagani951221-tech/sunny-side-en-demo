@@ -20,6 +20,19 @@
 /* tablets held upright, and phones held sideways: the same words, smaller */
 @media(max-aspect-ratio:1/1) and (min-width:600px){.pt{font-size:calc(var(--ms)*.76)}}
 @media(max-height:520px) and (min-aspect-ratio:1/1){.pt{font-size:calc(var(--s)*.68)}.ps:first-child .pt{top:max(var(--y),68px)}}
+/* picture 1 (.p1): the shop's name (.nm) stands behind the thing in front: photo, name, the cut-out {{C}}, and on top what the shop sells and where (.wh).
+   --by = the line the letters stand on, counted from the middle of the photo in photo heights, so it moves with the photo; --nh = height of the whole name in letter sizes; --ht = kept free at the top; --bl = where the font has its base line; --up = photo and words moved up;
+   --po = which part of the photo stays when the window is wide and low: .5 the middle, .2 more of the top, so that there is more wall for the name */
+.p1{--ih:max(100cqh,62.5cqw);--ht:80px;--up:0px;--po:.5;--ba:calc(50cqh + var(--by)*var(--ih) - var(--up) + (.5 - var(--po))*(var(--ih) - 100cqh));--fb:min(var(--s),(var(--ba) - var(--ht))/var(--nh))}
+.photo .p1>h1{position:static}.photo .pt.nm{z-index:0;line-height:.84;font-size:calc(var(--z,1)*var(--fb));top:calc(var(--ba) + (var(--dy,0) - var(--bl)*var(--z,1))*var(--fb));bottom:auto;left:var(--x,auto);right:var(--r,auto)}
+.photo .pt.wh{z-index:3;top:var(--wy,auto);bottom:var(--wb,auto);left:var(--x,auto);right:var(--r,auto);max-width:var(--ww,none);white-space:normal;text-wrap:balance;font-size:var(--ws);line-height:1.1;letter-spacing:-.015em}
+.wh small{display:block;margin-top:.45em;font-size:max(.5em,1.06rem);line-height:1.3;letter-spacing:0;font-weight:500}
+.p1 img{translate:0 calc(-1*var(--up));object-position:50% calc(var(--po)*100%)}.ps .cut img{z-index:2}
+/* the name is on the picture already, so the small one in the header waits for picture 2 */
+.photo header :is(.brand,.name,.name+small,.demo){transition:opacity .3s,visibility .3s}.photo:has(.pw>.p1.on) header :is(.brand,.name,.name+small,.demo){opacity:0;visibility:hidden}
+.pw>.p1 .nm{animation:rise 1.2s .15s cubic-bezier(.16,1,.3,1) both}@keyframes rise{from{opacity:0;translate:0 18%}}
+@media(max-aspect-ratio:1/1){.p1{--ih:max(100cqh,166.667cqw)}}
+@media(prefers-reduced-motion:reduce){.pw>.p1 .nm{animation:none}}
 
 /* ── Sunny Side: photos */
 body{--vb:#FBF3D2;--vk:#17364B;--vg:var(--gut)}
@@ -64,5 +77,11 @@ body{--vb:#FBF3D2;--vk:#17364B;--vg:var(--gut)}
   #make{display:block;padding:0 18px 48px;overflow:clip}#make figure{width:92vw;margin:0 -30vw 26px auto}
   .photo .pics{height:92vw}
 }
-@media(max-aspect-ratio:1/1) and (min-width:600px){.ps:first-child img{object-position:50% 20%}}
+@media(max-aspect-ratio:1/1) and (min-width:600px){}
 @media(max-height:520px) and (min-aspect-ratio:1/1){.plates button{width:48px;height:48px;padding:4px}.pw{--bb:82px}.plates{bottom:10px;gap:8px}.own{bottom:12px;min-height:48px}}
+/* picture 1: the name behind the thing in front */
+.p1{--bl:.832;--by:-.115;--s:16.2cqw;--nh:.75;--ht:84px}.n1{--x:calc(50cqw - 2.89*var(--fb))}.n2{--x:calc(50cqw + .69*var(--fb))}.n3{--r:3.4cqw;--z:.222;--dy:.34}.photo .pt.n3{z-index:3}
+.wh{--x:4.6cqw;--wb:calc(104px + 134px);--ww:29cqw;--ws:clamp(1.7rem,2.8cqw,3.1rem)}
+@media(max-aspect-ratio:1/1){.p1{--by:-.25;--s:27.8cqw;--ht:64px;--b2:calc(50cqh + .153*var(--ih) - var(--up))}.n1{--x:4cqw}.n2,.n3{--ba:var(--b2);--dy:0}.n2{--x:4cqw}.n3{--x:calc(4.4cqw + 2.32*var(--fb));--r:auto;--z:.26}.wh{--x:4.6cqw;--wb:auto;--wy:calc(var(--b2) + 3.4cqw);--ww:92cqw;--ws:min(7.5cqw,3.4svh)}}
+@media(max-aspect-ratio:1/1) and (max-height:720px){.p1{--up:34px}}
+@media(max-height:520px) and (min-aspect-ratio:1/1){.p1{--s:10cqw;--ht:22px}.n1{--x:3cqw}.n2{--x:calc(3cqw + 3.58*var(--fb))}.n3{--z:.42;--dy:.62}.wh{--wb:calc(104px + 74px);--ww:34cqw;--ws:1.34rem}}
